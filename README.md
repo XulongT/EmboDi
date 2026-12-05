@@ -9,7 +9,7 @@
   <a href="https://github.com/XulongT/EmboDi" title="arXiv link pending; opens the repository">
     <img src="https://img.shields.io/badge/arXiv-EmboDi-green" alt="arXiv">
   </a>
-  <a href="https://github.com/XulongT/EmboDi" title="Project Page link pending; opens the repository">
+  <a href="https://dearbobby9.github.io/projects/embodi/">
     <img src="https://img.shields.io/badge/Project_Page-EmboDi-blue" alt="Project Page">
   </a>
   <a href="https://github.com/XulongT/EmboDi">
